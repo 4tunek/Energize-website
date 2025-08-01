@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <title> EnerGize</title>
+</head>
+<body>
+  <!--- Header section-->
+  <header>
+    <nav>
+    <ul class="sidebar">
+      <li onclick="hideSidebar()"><a href="#"><i class="fa-solid fa-xmark"></i></a></li>
+      <li><a href="#home"></a>Home</li>
+      <li><a href="#aboutus"></a>About Us</li>
+      <li><a href="#blog"></a>Blog</li>
+      <li><a href="login"><button><span class="user-icon"><i class="fa-solid fa-user"></i></span>Log in</button></a></li>
+    </ul>
+
+    <img src="images/logo.png" alt="logo">
+    <ul>
+      <li class="hideOnMobile"><a href="#home"></a>Home</li>
+      <li class="hideOnMobile"><a href="#aboutus"></a>About Us</li>
+      <li class="hideOnMobile"><a href="#blog"></a>Blog</li>
+      <li class="hideOnMobile"><a href="login"><button><span class="user-icon"><i class="fa-solid fa-user"></i></span>Log in</button></a></li>
+      <li class="menu-button"  onclick="showSidebar()"><a href="#"><i class="fa-solid fa-bars fa-2x"></i></a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <!---- Main Content-->
+  <main>
+    <section id="section-1">
+  <div class="content-info">
+    <h1>Transform Your Fitness Journey. Start Today!</h1>
+    <p>Track workouts, monitor progress, and achieve your goals with <br/> our all-in-one fitness app.</p>
+    <div class="content-btn">
+    <a href="#getstarted"><button class="btn-1">Get Started</button></a>
+    <a href="#bookademo"><button class="btn-2"><span class="icon-1"><i class="fa-solid fa-dumbbell"></i></span>Book a Demo </button></a>
+      </div>
+      </div>
+  </section>
+
+  <section id="section-2">
+    <h2>Discover how our app works and get fit in<br/>no time</h2>
+    <img src="images/video-preview.png" alt="video-preview">
+    <a href="#getstarted"><button>Get Started</button></a>
+  </section>
+
+  <section id="section-3">
+    <h2>Hear from our satisfied users who<br/>transformed their lives.</h2>
+    <div class="container">
+      <div class="feedback">
+        <article>
+          <p>
+          <q>I've lost 10 pounds in just a month!
+            This app keeps me motivated and on <br/> track with my fitness goals.</q>
+          </p>
+          <span>Alice Johnson</span>
+          <p>Health Coach</p>
+        </article>
+      </div>
+
+      <div class="feedback">
+        <article>
+          <p>
+          <q>The workout plans are easy to
+          follow, and the progress tracking features is incredibly helpful.I feel
+          stronger everyday.</q>
+          </p>
+          <span>Mark Thompson</span>
+          <p>Personal Trainer</p>
+        </article>
+      </div>
+
+      <div class="feedback">
+        <article>
+          <p>
+          <q>This app has changed my fitness routine completely. I love the 
+            community support and challenges!</q>
+          </p>
+          <span>Alice Johnson</span>
+          <p>Health Coach</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="section-4">
+    <div class="pricing">
+    <h4>Pricing</h4>
+    <p>Start with our free plan and unlock premium features as you grow.</p>
+    </div>
+    <div class="container-2">
+      <div class="gray-card">
+        <h2>Basic</h2>
+        <p>Ideal for beginners to track workouts and monitor progress.</p>
+        <h2>Free</h2><span>*No credit card needed</span>
+        <hr>
+<p><span class="icon-2"><i class="fa-solid fa-check"></i></span>Customizable workout plans </p>
+<p><span class="icon-2"><i class="fa-solid fa-check"></i></span>Track daily progress</p>
+<p><span class="icon-2"><i class="fa-solid fa-check"></i></span>Nutrition tracker</p>
+<p><span class="icon-2"><i class="fa-solid fa-check"></i></span>Access to community changes</p>
+        <a href="#getstarted"><button>Get Started</button></a>
+      </div>
+
+      <div class="black-card">
+        <h2>Pro</h2>
+        <p>Everything in the basic plan plus advanced features for serious athletes.</p>
+        <h2>$29</h2><span>/month</span>
+        <hr>
+        <p>Unlock premium features:</p>
+<p><span class="icon-2"><i class="fa-solid fa-check"></i></span>Personalized coaching</p>
+<p><span class="icon-2"><i class="fa-solid fa-check"></i></span>Advanced analytics</p>
+<p><span class="icon-2"><i class="fa-solid fa-check"></i></span>Offline access</p>
+        <a href="#getstarted"><button>Get Started</button></a>
+      </div>
+      </div>
+    <p class="remark">All prices are in USD and charged per month with applicable taxes added at checkout.</p>
+  </section>
+
+  <section id="section-5">
+    <h2>Frequently Asked Questions</h2>
+    <div class="options">
+      <span class="all-option">All</span>
+      <span>Getting Started</span>
+      <span>Pricing</span>
+    </div>
+
+    <p>How can the app help to achieve fitness goals?</p><span class="sign">+</span>
+    <hr>
+    <p>Can I customize my workout plans?</p><span class="sign">+</span>
+    <hr>
+    <p>Is there a free trial available?</p><span class="sign">+</span>
+    <hr>
+  </section>
+
+  <section id="footer">
+  <img src="images/logo-white-footer.png" alt="EnerGize logo">
+  <div class="footer-info">
+    <h6>Privacy Policy</h6>
+    <br/>
+    <h6>Terms of Service</h6>
+    <br/>
+    <h6>Contact Us</h6>
+  </div>
+  <p>2025 Fitness App by Obidimalor Fortune. All right reserved.</p>
+  </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

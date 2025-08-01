@@ -1,0 +1,912 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: poppins,sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+nav {
+  position: fixed;
+  display: flex;
+  padding: 20px 20px;
+  justify-content: space-between;
+  width: 100%;
+  background-color: rgb(240, 236, 236);
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav img {
+  margin-left: 120px;
+  margin-top: 13px;
+  width: 100px;
+  height: 20px;
+}
+
+nav ul {
+  width: 100%;
+  display: flex;
+  list-style: none;
+  font-weight: 700;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+
+
+nav ul li:hover, nav button:hover {
+  color: blue;
+  cursor: pointer;
+  transition: color 1s ease 0s;
+}
+
+nav a {
+  height: 100%;
+  padding: 10px 30px;
+}
+
+nav button {
+  padding: 12px 20px;
+  font-size: 18px;
+  background-color: rgb(221, 218, 218);
+  border: none;
+  border-radius: 10px;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  height: 100vh;
+  width: 250px;
+  z-index: 999;
+  background-color: rgb(240, 236, 236);
+  box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 30px;
+  padding: 40px 0; 
+}
+
+.sidebar li {
+  width: 100%;
+}
+
+.sidebar a {
+  width: 100%;
+}
+
+.sidebar button {
+  width: 80%;
+}
+
+.user-icon {
+  margin-right: 13px;
+}
+
+#section-1 {
+  padding-top: 70px;
+  height: 130vh;
+  background: url(images/hero-transparent-background.png) no-repeat;
+  background-position: 100px 280px;
+  background-size: 85vw;
+  width: 100%;
+}
+
+#section-1 img {
+  margin-top: 100px;
+}
+
+
+.content-info {
+  margin-top: 100px;
+}
+
+.content-info h1 {
+  font-size: 50px;
+  width: 50%;
+  margin-bottom: 25px;
+  margin-left: 120px;
+}
+
+.content-info p {
+  font-size: 18px;
+  line-height: 25px;
+  margin-left: 120px;
+}
+
+.content-btn {
+  margin-top: 20px;
+  width: 30%;
+  margin-left: 120px;
+}
+
+.btn-1, .btn-2 {
+  padding: 17px 27px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.btn-1 {
+  background-color: rgb(87, 87, 255);
+  color: white;
+}
+
+.btn-2:hover {
+  background-color: rgb(238, 236, 236);
+  transition: background-color 0.7s ease 0s;
+}
+
+.btn-1:hover{
+  background-color: rgb(105, 105, 252);
+  color: white;
+  cursor: pointer;
+  transition: color, 0.7s ease 0s;
+}
+
+.icon-1 {
+  margin-right: 5px;
+}
+
+
+.icon-2 {
+margin-right: 10px;
+}
+
+
+.image-section img {
+  width: 80vw;
+  margin-left: 120px;
+}
+
+
+#section-2 {
+  background-color: black;
+  margin-top: 10px;
+  width: 100%;
+}
+
+#section-2 h2 {
+  padding-top: 60px;
+  text-align: center;
+  font-size: 40px;
+  color: white;
+}
+
+#section-2 img {
+  margin-left: 280px;
+  margin-top: 25px;
+  width: 60%;
+  height: 400px;
+}
+
+#section-2 a {
+  display: block;
+  margin-left: 630px;
+  margin-top: 20px;
+}
+
+#section-2 button {
+  padding: 18px 23px;
+  margin-bottom: 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(87, 87, 255);
+  color: white;
+}
+
+#section-2 button:hover {
+  background-color: rgb(69, 69, 248);
+  color: white;
+  transition: background-color 0.7s ease 0s;
+}
+
+#section-3 {
+  background-color: rgb(24, 24, 24); 
+  width: 100%;
+}
+
+#section-3 h2 {
+  padding-top: 100px;
+  color: white;
+  margin-left: 120px;
+  font-size: 40px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 120px;
+  margin-top: 50px;
+  gap: 30px;
+}
+
+.feedback {
+  border: 1px solid;
+  padding: 30px 20px;
+  border-radius: 10px;
+  font-size: 18px;
+  color: black;
+  background-color: white;
+  width: 350px;
+  margin-bottom: 50px;
+}
+
+.feedback p {
+  margin-bottom: 20px;
+}
+
+.feedback span {
+  font-weight: 900;
+}
+
+#section-4 {
+  margin-top: 70px;
+  width: 100%;
+}
+
+.pricing {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.pricing h4 {
+  font-size: 40px;
+  color: rgb(56, 55, 55);
+  margin-bottom: 20px;
+}
+
+.pricing p {
+  font-size: 20px;
+  color: rgb(56, 55, 55);
+}
+
+
+.container-2 {
+  margin-left: 320px;
+  margin-bottom: 30px;
+  display: flex;
+  gap: 30px;
+}
+
+.gray-card, .black-card {
+  border: 1px solid;
+  padding: 20px 30px;
+  border-radius: 10px;
+  border-style: groove;
+  width: 350px;
+}
+
+.gray-card {
+  background-color: rgb(236, 233, 233);
+}
+
+.black-card {
+  background-color: black;
+  color: white;
+}
+
+.gray-card h2, .black-card h2 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 35px;
+  display: inline-block;
+}
+
+.gray-card p, .black-card p {
+  margin-top: 25px;
+  font-size: 19px;
+}
+
+.gray-card p, .gray-card span {
+  color: rgb(56, 55, 55);
+}
+
+.gray-card h2 {
+  color: rgb(61, 60, 60);
+}
+
+.gray-card {
+  color: rgb(56, 55, 55);
+}
+
+.gray-card span {
+  font-size: 19px;
+  margin-left: 10px;
+} 
+
+.black-card span {
+  font-size: 19px;
+  margin-left: 4px;
+}
+
+.gray-card button, .black-card button {
+  margin-top: 40px;
+  margin-bottom: 10px;
+  padding: 15px 120px;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(87, 87, 255);
+  color: white;
+  font-size: 16px;
+}
+
+.gray-card button:hover {
+  background-color: rgb(104, 104, 247);
+  transition: background-color 0.7s ease 0s;
+  cursor: pointer;
+}
+
+.black-card button:hover {
+  background-color: rgb(68, 68, 248);
+  transition: background-color 0.7s ease 0s;
+  cursor: pointer;
+}
+
+.remark {
+  text-align: center;
+  color: rgb(56, 55, 55);
+  font-size: 20px;
+  margin-left: 50px;
+  margin-bottom: 30px;
+}
+
+#section-5 {
+  background-color: rgb(233, 230, 230);
+  padding-top: 80px;
+  height: 107vh;
+  width: 100%;
+}
+
+#section-5 h2, .options {
+  text-align: center;
+}
+
+#section-5 h2 {
+  margin-bottom: 30px;
+  font-size: 35px;
+}
+
+#section-5 p {
+  margin-left: 300px;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  font-size: 22px;
+}
+
+#section-5 hr {
+  width: 62%;
+  margin-left: 300px;
+}
+
+  .sign {
+  margin-left: 83%;
+  font-size: 32px;
+}
+
+.options {
+  margin-bottom: 50px;
+  margin-left: 38%;
+  background-color: rgb(211, 206, 206);
+  border: 1px solid;
+  border-style: groove;
+  padding: 20px 0px;
+  border-radius: 10px;
+  width: 350px;
+}
+
+.all-option {
+  border-radius: 7px;
+  padding: 12px 20px;
+  background-color: rgb(87, 87, 255);
+  color: white;
+}
+
+.options span {
+  margin-left: 10px;
+}
+
+#footer {
+  padding-bottom: 40px;
+  background-color: black;
+  color: white;
+  width: 100%;
+}
+
+#footer img, .footer-info {
+  margin-left: 150px;
+}
+
+#footer img {
+  width: 200px;
+  margin-top: 40px;
+}
+
+#footer p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.footer-info {
+  margin-top: 15px;
+  font-size: 22px;
+}
+
+.menu-button {
+  display: none;
+}
+
+
+/* media query */
+
+@media (max-width: 768px)  {
+
+  nav {
+  padding: 15px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+  nav img {
+  margin-left: 0;
+  margin-top: 0;
+}
+
+
+  .content-info h1 {
+  font-size: 50px;
+  width: 80%;
+  margin-left: 20px;
+}
+
+.content-info p {
+  font-size: 20px;
+  line-height: 25px;
+  margin-left: 20px;
+  width: 80%;
+}
+
+#section-1 {
+  background: url(images/hero-transparent-background.png) no-repeat;
+  background-position: 20px 350px;
+  background-size: 136vw;
+  height: 160vh;
+  width: 138%;
+}
+
+  .btn-1, .btn-2 {
+  width: 200px;
+  padding: 17px 10px;
+  }
+
+  .content-btn {
+  margin-left: 20px;
+  display: flex;
+  gap: 7px;
+  width: 80%;
+}
+
+#section-2 {
+  width: 138vw;
+}
+
+#section-2 h2 {
+  font-size: 30px;
+}
+
+#section-2 img {
+  margin-left: 60px;
+  width: 90%;
+  height: auto;
+}
+
+#section-2 a {
+  margin-left: 460px;
+}
+
+#section-3 {
+  width: 1059px;
+}
+
+#section-3 h2 {
+  margin-left: 50px;
+  font-size: 30px;
+}
+
+.container {
+  display: flex;
+  gap: 10px;
+  margin-left: 50px;
+  width: 96%;
+}
+
+.feedback {
+  width: 30%;
+}
+
+#section-4 {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.pricing h4 {
+  font-size: 40px;
+  margin-left: 250px;
+}
+
+.pricing p {
+  margin-left: 240px;
+  width: 600px;
+}
+
+.container-2 {
+  display: flex;
+  gap: 15px;
+  margin-left: 120px;
+  width: 800px;
+}
+
+.remark {
+  font-size: 18px;
+  margin-left: 180px;
+  width: 700px;
+}
+
+.gray-card button, .black-card button {
+  font-size: 16px;
+  padding: 20px 120px;
+}
+
+.gray-card, .black-card {
+  width: 100%;
+}
+
+#section-5 {
+  width: 139%;
+  height: 130vh;
+}
+
+#section-5 p, #section-5 hr {
+    margin-left: 20px;
+    width: 90%;
+  }
+
+  #section-5 h2 {
+  text-align: center;
+}
+
+.options {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+#footer {
+  width: 139%;
+}
+
+#footer img {
+    width: 150px;
+    margin-top: 20px;
+    margin-left: 15px;
+  }
+
+  .footer-info {
+    margin-left: 15px;
+    margin-right: 20px;
+  }
+
+
+
+
+
+
+
+}
+
+
+
+@media (min-width: 670px) and (max-width:1041) {
+
+  .hideOnMobile {
+    display: none;
+  }
+  .menu-button {
+    display: block;
+    margin-right: 40px;
+  }
+
+  .sidebar {
+    height: 100%;
+    width: 40%;
+}
+
+nav img {
+  margin-left: 20px;
+}
+
+.content-info h1 {
+  font-size: 51px;
+  width: 90%;
+  text-align: center;
+  margin-left: 130px;
+}
+
+.content-info p {
+  text-align: center;
+  font-size: 18px;
+  width: 90%;
+  line-height: 25px;
+  margin-left: 120px;
+}
+
+.content-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-left: 10px;
+  align-items: center;
+  margin-left: 132px;
+}
+
+  .btn-1, .btn-2 {
+  width: 870px;
+  }
+
+
+#section-1 {
+  background: url(images/hero-bg-mobile.png) no-repeat;
+  background-position: 200px 550px;
+  background-size: 70vw;
+  height: 225vh;
+  width: 120%;
+}
+
+#section-2 h2 {
+  font-size: 40px;
+  text-align: center;
+}
+
+#section-2 {
+  width: 135%;
+  height: auto;
+}
+
+#section-2 img {
+  margin-left: 20px;
+  margin-top: 25px;
+  width: 95%;
+  display: block;
+  height: auto;
+}
+
+#section-2 a {
+  margin-left: 10px;
+  margin-top: 30px;
+  display: block;
+  text-align: center;
+}
+
+#section-3 {
+  width: 135%;
+}
+
+.container {
+  flex-direction: column;
+  gap: 10px;
+  margin-left: 15px;
+}
+
+#section-3 h2 {
+  font-size: 40px;
+  text-align: center;
+  margin-left: 10px;
+}
+
+
+.feedback {
+  width: 100%;
+  font-size: 22px;
+  padding: 20px;
+  margin-bottom: 40px;
+}
+
+
+.pricing p {
+  margin-left: 120px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.pricing h4 {
+  margin-left: 120px;
+  text-align: center;
+}
+
+.container-2 {
+  margin-left: 32px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.gray-card, .black-card {
+  width: 110%;
+  padding: 60px;
+}
+
+.gray-card button, .black-card button {
+  padding: 17px 280px;
+  font-size: 25px;
+  width: 100%;
+}
+
+.remark {
+  text-align: center;
+  font-size: 20px;
+  line-height: 25px;
+  margin-left: 40px;
+}
+
+#section-5 {
+  width: 135%;
+  height: 700px;
+}
+
+.options {
+  margin-left: 230px;
+  width: 50%;
+  padding: 25px 0px;
+}
+
+.all-option {
+  margin-right: 170px;
+}
+
+.options span {
+  margin-right: 50px;
+}
+
+#section-5 p {
+  margin-left: 17px;
+  font-size: 22px;
+  display: inline-block;
+}
+
+#section-5 hr {
+  width: 94%;
+  margin-left: 17px;
+}
+
+  .sign {
+  margin-left: 93%;
+  font-size: 35px;
+}
+
+#section-5 p {
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+#footer {
+  width: 135%;
+}
+
+#footer img, .footer-info {
+  margin-left: 20px;
+}
+
+}
+
+
+
+@media (max-width: 480px) {
+  .sidebar {
+    width: 50%;
+    height: 100%;
+  }
+
+  .sidebar button {
+  width: 90%;
+}
+
+  nav img {
+    margin-left: 10px;
+    width: 100px;
+  }
+
+
+.content-info {
+  width: 170%;
+  margin-top: 140px;
+}
+
+
+.content-info h1 {
+  font-size: 63px;
+  width: 90%;
+  margin-left: 70px;
+}
+
+.content-info p {
+  font-size: 25px;
+  line-height: 30px;
+  margin-left: 70px;
+}
+
+  .content-btn {
+    gap: 8px;
+    margin-left: 100px;
+  }
+
+.btn-1, .btn-2 {
+  width: 770px;
+  padding: 30px 0;
+  font-size: 24px;
+  }
+
+
+#section-1 {
+  background: url('images/hero-bg-mobile.png') no-repeat bottom;
+  background-size: contain;
+  width: 100%;
+  height: 250vh;
+  margin-bottom: 60px; 
+}
+
+
+#section-2 {
+  width: 186%;
+  height: auto;
+}
+
+  #section-2 h2 {
+    font-size: 40px;
+    text-align: center;
+  }
+
+  #section-3 {
+  width: 186%;
+}
+
+  #section-3 h2 {
+    font-size: 40px;
+  }
+
+  .pricing h4 {
+  margin-left: 290px;
+}
+
+.pricing p {
+  margin-left: 110px;
+  font-size: 26px;
+}
+
+.gray-card, .black-card {
+    width: 106%;
+  }
+
+  #section-5 {
+    width: 186%;
+  }
+
+#footer {
+  width: 186%;
+}
+
+}
+
+
+
+
+
